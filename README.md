@@ -8,8 +8,7 @@ A mobile app that allows you to create a grocery list and share it with others.
 
 - Right now, the app is only available for Android devices.
 
-- We are open to contributions. If you would like to contribute, please read the
-[contribution guidelines](CONTRIBUTING.md).
+- We are open to contributions. If you would like to contribute, please read the [contribution guidelines](CONTRIBUTING.md).
 
 - We are also open to design suggestions. If you would like to suggest a design, feel free to open an [issue](https://github.com/nixrajput/grocery-list-maker-flutter/issues).
 
@@ -21,10 +20,22 @@ A mobile app that allows you to create a grocery list and share it with others.
 
 You can download the app from the [releases page][releases].
 
+## Run
+
+You need Flutter 3.3.10. The code does not compile with a current version, such as 3.44.
+
+```bash
+git clone https://github.com/nixrajput/grocery-list-maker-flutter.git
+cd grocery-list-maker-flutter
+flutter pub get
+flutter run
+```
+
+In December 2026, `flutter analyze` and the compilation of the Dart code were tested. The Android build was not tested then.
+
 ## Contributing
 
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of
-conduct, and the process for submitting pull requests to us.
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
 
 ## Authors
 
@@ -51,8 +62,7 @@ conduct, and the process for submitting pull requests to us.
 
 ## License
 
-This project is licensed under the GPL-3.0 License - see the
-[LICENSE.md](LICENSE.md) file for details.
+This project is licensed under the GPL-3.0 License - see the [LICENSE.md](LICENSE.md) file for details.
 
 ## Activities
 
@@ -60,17 +70,7 @@ This project is licensed under the GPL-3.0 License - see the
 
 ## Connect With Me
 
-[<img align="left" alt="nixrajput | Website" width="24px" src="https://raw.githubusercontent.com/nixrajput/nixlab-files/master/images/icons/globe-icon.svg" />][website]
-
-[<img align="left" alt="nixrajput | GitHub" width="24px" src="https://raw.githubusercontent.com/nixrajput/nixlab-files/master/images/icons/github-brands.svg" />][github]
-
-[<img align="left" alt="nixrajput | Instagram" width="24px" src="https://raw.githubusercontent.com/nixrajput/nixlab-files/master/images/icons/instagram-brands.svg" />][instagram]
-
-[<img align="left" alt="nixrajput | Facebook" width="24px" src="https://raw.githubusercontent.com/nixrajput/nixlab-files/master/images/icons/facebook-brands.svg" />][facebook]
-
-[<img align="left" alt="nixrajput | Twitter" width="24px" src="https://raw.githubusercontent.com/nixrajput/nixlab-files/master/images/icons/twitter-brands.svg" />][twitter]
-
-[<img align="left" alt="nixrajput | LinkedIn" width="24px" src="https://raw.githubusercontent.com/nixrajput/nixlab-files/master/images/icons/linkedin-in-brands.svg" />][linkedin]
+[Website][website] | [GitHub][github] | [Facebook][facebook] | [Twitter][twitter] | [LinkedIn][linkedin] | [Instagram][instagram]
 
 [github]: https://github.com/nixrajput
 [website]: https://nixlab.co.in
@@ -78,5 +78,5 @@ This project is licensed under the GPL-3.0 License - see the
 [twitter]: https://twitter.com/nixrajput07
 [instagram]: https://instagram.com/nixrajput
 [linkedin]: https://linkedin.com/in/nixrajput
-[portfolio]: https://nixrajput.nixlab.co.in
+[portfolio]: https://nixrajput.com
 [releases]: https://github.com/nixrajput/grocery-list-maker-flutter/releases
